@@ -129,7 +129,7 @@ export default function Catalog(props: Props) {
               <option value="title">A-Z</option>
             </select>
           </div>
-          <div class="flex gap-1.5 overflow-x-auto no-scrollbar -mx-5 px-5 lg:mx-0 lg:px-0">
+          <div class="flex gap-1.5 overflow-x-auto overflow-y-hidden overscroll-x-contain no-scrollbar -mx-5 px-5 lg:mx-0 lg:px-0">
             <button
               type="button"
               onClick={() => setFilter('all')}

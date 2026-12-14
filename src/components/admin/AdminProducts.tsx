@@ -388,7 +388,7 @@ export default function AdminProducts() {
             class="w-full h-10 pl-9 pr-3 bg-line-2 border-0 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:bg-white transition"
           />
         </div>
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <div class="flex items-center gap-2 overflow-x-auto overflow-y-hidden overscroll-x-contain no-scrollbar">
           <button type="button" onClick={() => setFilter('all')} class={`shrink-0 px-3 h-9 rounded-full border text-xs font-semibold transition cursor-pointer ${filter() === 'all' ? 'bg-ink border-ink text-white' : 'bg-white border-line text-ink-soft hover:bg-line-2'}`}>Todos</button>
           <For each={getRooms()}>
             {(r) => (
